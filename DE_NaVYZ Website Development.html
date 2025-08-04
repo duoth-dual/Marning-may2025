@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)http://127.0.0.1:5500/index.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+      <title>DE_NaVYZ Website Development</title>
+</head>
+<body>
+
+<form action="http://127.0.0.1:5500/Action_pag.phd" method="post">
+
+    <div>
+       <label for="name">Full name:</label>
+       <input type="text" id="full name" name="full name" required>
+
+       </div>
+
+       <br>
+
+       <div>
+        <label for="pass">Password:</label>
+        <input type="password" id="pass" name="pass" maxlength="8" required="">
+       </div>
+
+       <br>
+
+       <div>
+        <label for="sex">Gender:</label>
+        <select name="sex" id="Gender" name="gender" required>
+            <option value="Male"></option>
+            <option value="Female"></option>
+            <option value="Other"></option>
+            </select>
+       </div>
+
+       <br>
+
+       <div>
+        <label for="number">Phone no:</label>
+        <input type="number" id="phone" name="phone">
+       </div>
+
+       <br>
+
+       <div>
+        <label for="education">Level of education</label>
+        <input type="text" name="education" id="education" required>
+       </div>
+
+       <br>
+
+       <div>
+        <label for="experience">Experience in ICT field.</label>
+        <textarea name="experience" id="experience" rows="2"></textarea>
+       </div>
+
+       <br>
+
+       <div>
+        <label for="document">Upload academic certificate(pdf only):</label>
+        <input type="file" id="document" name="document" accept="pdf" required>
+       </div>
+
+       <br>
+
+       <div>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+       </div>
+
+       <br>
+
+       <div>
+        <label for="bdate">Date of birth:</label>
+        <input type="date" id="bdate" name="bdate">
+       </div>
+
+       <br>
+
+       <div>
+        <label for="qunatity">Qunatity:</label>
+        <input type="number" id="qunatity" name="qunatity" min="0" maxlength="10" value="5">
+       </div>
+
+       <br>
+
+       <div>
+        <label for="title">Title:</label>
+        
+        <label for="mr.">Mr.</label>
+        <input type="radio" id="mr." name="title" value="mr.">
+
+        <label for="mrs.">Mrs.</label>
+        <input type="radio" id="mrs." name="title" value="mrs.">
+
+        <label for="phd.">PDF.</label>
+        <input type="radio" id="phd." name="title" value="phd.">
+       </div>
+
+       <br>
+
+       <div>
+        <label for="payment">Payment:</label>
+        <select name="payment" id="payment">
+            <option value="visa">Visa</option>
+            <option value="Mastercard">mastercard</option>
+            <option value="Giftcard">giftcard</option>
+        </select>
+       </div>
+
+       <br>
+
+       <div>
+        <label for="scriber">Scriber</label>
+        <input type="checkbox" id="scriber" name="scriber">
+       </div>
+
+       <br>
+
+       <div>
+        <input type="Reset">
+       </div>
+
+       <br>
+
+       <div>
+        <button type="submit">Submit</button>
+       </div>
+
+</form>
+
+
+
+
+
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body></html>

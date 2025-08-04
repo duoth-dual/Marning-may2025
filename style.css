@@ -1,0 +1,39 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #fff;
+}
+.footer{
+    background-color: rgb(40, 40, 209);
+}
+.Container{
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    margin-top: 20;
+    padding: 80% 10%;
+}
+.Contact us{
+    font-size: 18px;
+    color: gold;
+    margin-bottom: 15px;
+}
+.lists ul li{
+    list-style: none;
+}
+.list ul li a{
+    text-decoration: none;
+    transition: 0.5 ease-in-out;
+}
+.list ul li a hover{
+    color: gold;
+}
+button-bar{
+    text-align: center;
+    border: 2px snow;
+}
+button-bar{
+    font-size: 16px;
+    font-weight: bold;
+}
